@@ -12,6 +12,8 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
++ has_many `playlists`
++ has_many `followed_playlists` through `playlist_follows`
 
 ## `songs`
 | column name       | data type | details                   |
@@ -47,3 +49,39 @@
 | `updated_at`      | datetime  | not null                  |
 + belongs_to `artist`
 + has_many `songs`
+
+## `playlists`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `title`           | string    | not null, indexed         |
+| `owner_id`        | integer   | not null, indexed         |
+| `description      | text      | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
++ belongs_to `user` (owner_id)
+
+## `playlist_song`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `playlist_id      | integer   | not null, indexed         |
+| `song_id`         | integer   | not null, indexed         |
+| `order`           | integer   | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
++ joins table between playlist and songs to keep track of which songs are added to which playlists
++ belongs_to `playlist`
++ belongs_to `song`
+
+## `playlist_follows`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `playlist_id      | integer   | not null, indexed         |
+| `follower_id`     | integer   | not null, indexed         |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
++ joins table between playlist and users to keep track of which playlists users are following
++ belongs_to `playlist`
++ belongs_to `user` (follower_id)
