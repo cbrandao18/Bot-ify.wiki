@@ -45,5 +45,5 @@
 | `artist_id`       | integer   | not null, indexed         |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-+ belongs_to artist
++ belongs_to `artist`
 + has_many `songs`
