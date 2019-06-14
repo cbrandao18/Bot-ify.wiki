@@ -65,7 +65,7 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `playlist_id      | integer   | not null, indexed         |
+| `playlist_id`     | integer   | not null, indexed         |
 | `song_id`         | integer   | not null, indexed         |
 | `order`           | integer   | not null                  |
 | `created_at`      | datetime  | not null                  |
