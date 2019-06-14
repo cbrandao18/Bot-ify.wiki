@@ -14,6 +14,7 @@
 + index on `session_token, unique: true`
 + has_many `playlists`
 + has_many `followed_playlists` through `playlist_follows`
++ has_many `played_songs` through `plays`
 
 ## `songs`
 | column name       | data type | details                   |
@@ -85,3 +86,15 @@
 + joins table between playlist and users to keep track of which playlists users are following
 + belongs_to `playlist`
 + belongs_to `user` (follower_id)
+
+## `plays`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `song_id`         | integer   | not null, indexed         |
+| `user_id`         | integer   | not null, indexed         |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
++ keeps track of which users played which songs
++ belongs_to `song`
++ belongs_to `user` who played the song
