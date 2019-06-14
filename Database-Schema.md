@@ -27,7 +27,6 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 + belongs_to `album`
-+ `album_id` foreign key to `albums` table
 + has_one `artist` through `album`
 
 ## `artists`
