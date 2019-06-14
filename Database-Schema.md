@@ -56,7 +56,7 @@
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | not null, indexed         |
 | `owner_id`        | integer   | not null, indexed         |
-| `description      | text      | not null                  |
+| `description`     | text      | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 + belongs_to `user` (owner_id)
