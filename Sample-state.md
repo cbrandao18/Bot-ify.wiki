@@ -1,4 +1,4 @@
-`{
+#{
   entities: {
     songs: {
       1: {
@@ -62,4 +62,4 @@
   ui: {},
   errors: {},
   session: {}
-}`
+}
