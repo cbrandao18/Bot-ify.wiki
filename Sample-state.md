@@ -1,4 +1,5 @@
-```{
+```javascript
+{
   entities: {
     songs: {
       1: {
