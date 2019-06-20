@@ -30,3 +30,5 @@
   * `PlaylistForm`
 * `/playlist/create`
   * `PlaylistForm`
+* `/playlist/:id`
+  * `PlaylistShow`
