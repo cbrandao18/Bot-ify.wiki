@@ -9,9 +9,9 @@
 * `/`
   * `Splash`
 * `/login`
-  * SessionForm
+  * `SessionForm`
 * `/signup`
-  * SessionForm
+  * `SessionForm`
 * `/browse/featured` (Navigated from Home button from NavBar)
   * ??
 * `/account`
