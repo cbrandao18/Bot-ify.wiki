@@ -23,7 +23,7 @@
         username: "blue_toucan",
         email: blue_macaw@gmail.com,
         playlistIds: [5, 13, 2],
-        followedPlaylist_ids: [1, 3]
+        followedPlaylistIds: [1, 3]
       },
       12: {
         id: 12,
