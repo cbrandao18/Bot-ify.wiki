@@ -1,6 +1,6 @@
 Welcome to the Spootify wiki!
 
-[Live Link](www.google.com)
+[Live Link](https://www.google.com)
 
 * [MVP List](https://github.com/cbrandao18/Spootify/wiki/MVP-List)
 * [Database Schema](https://github.com/cbrandao18/Spootify/wiki/Database-Schema)
