@@ -13,7 +13,7 @@
 * `/signup`
   * `SessionForm`
 * `/browse/featured` (Navigated from Home button from NavBar)
-  * `NonFollowedArtistsComponent`
+  * `NotFollowedArtistsComponent`
 * `/account`
   * `ProfileComponent`
 * `/search`
