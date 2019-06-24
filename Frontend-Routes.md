@@ -14,18 +14,28 @@
   * `SessionForm`
 * `/browse/featured` (Navigated from Home button from NavBar)
   * `BrowseComponent`
+  * `NavBarComponent`
+  * `NowPlayingComponent`
 * `/account`
   * `ProfileComponent`
+  * `NavBarComponent`
+  * `NowPlayingComponent`
 * `/search`
   * `SearchComponent`
+  * `NavBarComponent`
+  * `NowPlayingComponent`
 * `/library`
   * `LibraryComponent`
     * `PlaylistsIndex`
       * `PlaylistIndexItem`
   * `LibraryNavBar`
+  * `NavBarComponent`
+  * `NowPlayingComponent`
 * `/library/songs`
   * `SongsIndex`
     * `SongsIndexItem`
+  * `NavBarComponent`
+  * `NowPlayingComponent`
 * `/playlist/:id/edit`
   * `PlaylistForm`
 * `/playlist/create`
