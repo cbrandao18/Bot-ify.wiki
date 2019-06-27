@@ -24,6 +24,7 @@
 | `length`          | integer   | not null                       |
 | `album_id`        | integer   | not null, indexed, foreign key |
 | `explicit`        | boolean   | not null                       |
+| `album_order`     | integer   | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 + belongs_to `album`
