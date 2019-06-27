@@ -35,7 +35,8 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `name`            | string    | not null, indexed         |
-| `created_at`      | datetime  | not null                  |
+| `has_poster`      | boolean   | not null, default, false  |
+| `created_at`      | atetime   | not null                  |
 | `updated_at`      | datetime  | not null                  |
 + has_many `albums`
 + has_many `songs` through `album`
