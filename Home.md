@@ -1,4 +1,4 @@
-Welcome to the Spootify wiki!
+Welcome to the Botify wiki!
 
 [Live Link](https://bot-ify.herokuapp.com/#/)
 
